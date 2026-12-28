@@ -1,9 +1,10 @@
-# Aresta
+# Romildo Advocacia
 
-Site de quatro seções para um escritório de advocacia fictício. Nome, endereço, OAB e contatos são exemplos.
+Site de quatro seções para o escritório de Romildo, no Recife. Endereço, OAB, contatos e áreas de atuação ainda são exemplos.
+Enquanto isso, `noindex` no `index.html` mantém a página fora dos buscadores: remova ao publicar a versão final.
 
 - `site/`: o que vai para o ar (branch `gh-pages`)
-- `src/`: código da cena 3D, fotos originais e créditos (`src/raw/credits.json`)
+- `src/`: código da cena 3D, fotos originais e créditos (`src/raw/creditos-recife.json` e `src/raw/credits.json`)
 
 Gerar o pacote:
 

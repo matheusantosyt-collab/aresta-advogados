@@ -10,7 +10,7 @@ class P(BasePen):
     def _lineTo(s,p): s.o+=['l',*map(round,p)]
     def _qCurveToOne(s,c,p): s.o+=['q',*map(round,p),*map(round,c)]
     def _curveToOne(s,a,b,p): s.o+=['b',*map(round,p),*map(round,a),*map(round,b)]
-for c in 'AREST':
+for c in 'ROMILD':
     p=P(gs);gs[cm[ord(c)]].draw(p);G[c]={'ha':gs[cm[ord(c)]].width,'o':' '.join(map(str,p.o))}
 cap=f['OS/2'].sCapHeight
 json.dump({'glyphs':G,'familyName':'Hanken Grotesk','ascender':cap,'descender':0,'underlinePosition':0,'underlineThickness':0,'boundingBox':{'yMin':0,'yMax':cap,'xMin':0,'xMax':1000},'resolution':cap},open('src/letras.json','w'))

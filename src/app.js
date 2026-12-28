@@ -91,13 +91,13 @@ function cena(){
     linhas.forEach((txt,li)=>{
       let x=0;const fila=[],base=(linhas.length-1-li)*1.12;
       [...txt].forEach(c=>{
-        const ge=new TextGeometry(c,{font:fonte,size:1,depth:.32,curveSegments:14,bevelEnabled:true,bevelSize:.008,bevelThickness:.012,bevelSegments:2});
-        ge.computeBoundingBox();const b=ge.boundingBox;ge.translate(-b.min.x,0,-.16);
-        const m=new T.Mesh(ge,matL);m.position.x=x;m.userData.base=base;x+=b.max.x-b.min.x+.05;fila.push(m)});
-      const w=x-.05;fila.forEach(m=>{m.position.x-=w/2;grupo.add(m)});
+        const ge=new TextGeometry(c,{font:fonte,size:1,depth:.16,curveSegments:14,bevelEnabled:true,bevelSize:.008,bevelThickness:.012,bevelSegments:2});
+        ge.computeBoundingBox();const b=ge.boundingBox;ge.translate(-b.min.x,0,-.08);
+        const m=new T.Mesh(ge,matL);m.position.x=x;m.userData.base=base;x+=b.max.x-b.min.x+.12;fila.push(m)});
+      const w=x-.12;fila.forEach(m=>{m.position.x-=w/2;grupo.add(m)});
       grupo.userData.w=Math.max(grupo.userData.w,w)});
     return grupo}
-  const conj={larga:[letras(['ARESTA']),letras(['ARESTA'])],alta:[letras(['ARE','STA']),letras(['ARE','STA'])]};
+  const conj={larga:[letras(['ROMILDO']),letras(['ROMILDO'])],alta:[letras(['ROM','ILDO']),letras(['ROM','ILDO'])]};
   Object.values(conj).forEach(([a,b])=>{mundo.add(a);reflexo.add(b)});
 
   // cubos
@@ -124,7 +124,7 @@ function cena(){
     cam.aspect=W/H;cam.updateProjectionMatrix();altV=2*dist*Math.tan(16*Math.PI/180);largV=altV*cam.aspect;
     conj.larga.forEach(x=>x.visible=!ret);conj.alta.forEach(x=>x.visible=ret);
     const cj=ret?conj.alta:conj.larga,e=largV*(ret?.86:.93)/cj[0].userData.w;cj.forEach(x=>x.scale.setScalar(e));
-    fundo.scale.set(ret?34:70,ret?31:30,1)}
+    fundo.scale.set(ret?38:92,ret?31:30,1)}
   addEventListener('resize',medir);medir();
 
   const alvo={x:0,y:0,z:0,e:1,ry:0,rx:0},at={...alvo};
@@ -153,15 +153,15 @@ function cena(){
     else{
       const i=Math.floor(pA),f=pA-i;
       const giro=i+(f>.8&&i<3?suave((f-.8)/.2)*.5:0)-(f<.2&&i>0?(1-suave(f/.2))*.5:0);
-      const e0=ret?.31:.5;
-      alvo.x=mix(ret?largV*.27:largV*.225,ret?0:largV*.235,sai);alvo.e=mix(e0,ret?.86:1.5,sai);
-      alvo.y=mix(e0*1.01,ret?3.3:2.45+fl,sai);alvo.z=mix(ret?1.3:3.2,0,sai);
+      const e0=ret?.24:.4;
+      alvo.x=mix(ret?largV*.3:largV*.27,ret?0:largV*.235,sai);alvo.e=mix(e0,ret?.86:1.5,sai);
+      alvo.y=mix(e0*1.01,ret?3.3:2.45+fl,sai);alvo.z=mix(ret?2.6:3.8,0,sai);
       alvo.ry=-giro*Q-mix(.7,ret?.4:.48,sai)-Math.sin(sai*Math.PI)*.9;alvo.rx=mix(0,.17,sai)}
     const a=prim||calmo?1:1-Math.exp(-dt*(noCont?5:9));
     for(const q in alvo)at[q]+=(alvo[q]-at[q])*a;
     px+=(mx-px)*Math.min(1,dt*4);py+=(my-py)*Math.min(1,dt*4);
     prin.forEach(c=>{c.position.set(at.x,at.y,at.z);c.scale.setScalar(at.e);c.rotation.set(at.rx+py*.12*sai,at.ry+px*.25,0,'XYZ')});
-    const pos=ret?[[-.32,1.2,.22,.5],[-.02,1.9,.13,1.1],[-.05,-6,.3,.2]]:[[-.3,2.6,.36,.55],[.02,4.6,.24,1.2],[-.46,-6.5,.5,.3]];
+    const pos=ret?[[-.33,2.6,.15,.5],[.02,3.2,.1,1.1],[-.05,-6,.3,.2]]:[[-.34,3.4,.26,.55],[-.03,4.8,.17,1.2],[-.46,-6.5,.5,.3]];
     peq.forEach((par,i)=>{const [x,z,e,ry]=pos[i];par.forEach(c=>{
       c.visible=sai<.98&&!noCont;c.position.set(x*largV,e*1.01-sai*e*2.3,z);c.scale.setScalar(e);c.rotation.y=ry+(calmo?0:t*.00006)})});
     brilho.position.set(at.x-1.6*at.e,at.y+.6,at.z+2.4*at.e);
