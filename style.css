@@ -14,7 +14,7 @@ h1,h2,h3{font-weight:700;letter-spacing:-.045em;line-height:.95;text-wrap:balanc
 main{position:relative;z-index:1}
 
 .topo{position:fixed;inset:0 0 auto;z-index:10;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:18px var(--m);font-weight:600;transition:background .25s,color .25s}
-.topo.claro{background:#fff;color:#000}.topo.escuro{background:#000}
+.topo.claro{background:#fff;color:#000}.topo.escuro{background:#000}.topo.cruza{mix-blend-mode:difference}
 .lista .topo:not(.claro){background:#000}
 .topo a{text-decoration:none;padding:10px 0}
 .topo nav{display:flex;gap:32px}
@@ -25,7 +25,7 @@ main{position:relative;z-index:1}
 .botao{display:inline-block;background:#fff;color:#000;border:0;font:650 var(--texto)/1 Hanken,Arial,sans-serif;padding:20px 30px;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
 .botao:hover{background:#cfd6d8}.botao:active{transform:scale(.97)}
 
-.inicio{height:125svh;position:relative}
+.inicio{height:260svh;position:relative}
 .inicio-texto{background:linear-gradient(transparent 58%,rgb(0 0 0/.6) 80%);position:sticky;top:0;height:100svh;padding:0 var(--m) clamp(28px,4.5vh,56px);display:grid;grid-template-columns:1.55fr 1fr;gap:var(--m);align-items:end;align-content:end}
 .inicio h1{font-size:var(--grande)}
 .inicio-texto div{display:grid;gap:24px;justify-items:start}
@@ -87,7 +87,8 @@ footer details p{margin-top:12px;color:var(--cinza)}
 
 /* sem WebGL: o nome vira texto */
 .sem-gl #cena{display:none}
-.sem-gl .palavra{display:block;position:absolute;top:16svh;left:var(--m);right:var(--m);font-size:25vw;font-weight:800;letter-spacing:-.06em;line-height:.8;color:#3b4346}
+.sem-gl .palavra{display:block;position:absolute;top:16svh;left:var(--m);right:var(--m);font-size:21vw;font-weight:800;letter-spacing:-.06em;line-height:.8;color:#3b4346}
+.lista .inicio{height:100svh}
 /* sem WebGL ou com movimento reduzido: áreas em lista, com foto */
 .lista .atuacao,.lista .palco{height:auto;position:static}
 .lista .atuacao{background:#000}
