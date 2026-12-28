@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aresta Advogados, São Paulo</title>
+<meta name="description" content="Escritório de advocacia em São Paulo para litígios, contratos, imóveis e família.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23000' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fff' d='M15 5v22L5 22V10zM17 5v22l10-5V10z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#atuacao">Pular para o conteúdo</a>
+<canvas id="cena" aria-hidden="true"></canvas>
+
+<header class="topo">
+  <a class="marca" href="#inicio">Aresta</a>
+  <nav aria-label="Principal"><a href="#atuacao">Atuação</a><a href="#metodo">Método</a></nav>
+  <a class="acao-topo" href="#contato">Contato</a>
+</header>
+
+<main>
+  <section id="inicio" class="inicio">
+    <p class="palavra" aria-hidden="true">ARESTA</p>
+    <div class="inicio-texto">
+      <h1>Todo caso tem outro lado</h1>
+      <div>
+        <p>Aresta é um escritório de advocacia em São Paulo para litígios, contratos, imóveis e família.</p>
+        <a class="botao" href="#contato">Conte o seu caso</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="atuacao" class="atuacao">
+    <div class="palco">
+      <h2 class="titulo-area">Áreas de atuação</h2>
+      <div class="areas">
+        <article class="area ativa">
+          <img src="img/litigios.jpg" alt="Edifício Altino Arantes, em São Paulo, visto de baixo" width="768" height="768" loading="lazy">
+          <h3>Litígios</h3>
+          <p>Disputas cíveis e comerciais, da primeira notificação ao último recurso.</p>
+          <ul><li>Cobranças e execuções</li><li>Responsabilidade civil</li><li>Conflitos entre sócios</li><li>Arbitragem</li></ul>
+        </article>
+        <article class="area">
+          <img src="img/contratos.jpg" alt="Caneta sobre páginas de um contrato" width="768" height="768" loading="lazy">
+          <h3>Contratos</h3>
+          <p>Redação, revisão e negociação do documento que evita a próxima disputa.</p>
+          <ul><li>Acordos de sócios</li><li>Compra e venda de empresas</li><li>Prestação de serviços</li><li>Confidencialidade</li></ul>
+        </article>
+        <article class="area">
+          <img src="img/imoveis.jpg" alt="Fachada curva do Edifício Copan, em São Paulo" width="768" height="768" loading="lazy">
+          <h3>Imóveis</h3>
+          <p>Segurança para comprar, alugar, construir ou regularizar um imóvel.</p>
+          <ul><li>Análise de matrícula</li><li>Locação e despejo</li><li>Usucapião</li><li>Condomínios</li></ul>
+        </article>
+        <article class="area">
+          <img src="img/familia.jpg" alt="Criança de bicicleta diante de um muro de concreto em um parque de São Paulo" width="768" height="768" loading="lazy">
+          <h3>Família</h3>
+          <p>Decisões difíceis conduzidas com discrição, do divórcio ao inventário.</p>
+          <ul><li>Divórcio e partilha</li><li>Guarda e pensão</li><li>Inventário</li><li>Testamento e sucessão</li></ul>
+        </article>
+      </div>
+      <div class="passos" role="group" aria-label="Escolher área">
+        <button type="button" aria-current="true">Litígios</button><button type="button">Contratos</button><button type="button">Imóveis</button><button type="button">Família</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodo" class="metodo">
+    <h2>Como trabalhamos</h2>
+    <p class="manifesto">Antes de defender um lado, estudamos todos: o da outra parte, o do juiz, o do tempo e o do custo.</p>
+    <div class="etapas">
+      <article>
+        <img src="img/sombra.jpg" alt="Passagem coberta com faixas de sombra em um parque de São Paulo" width="1024" height="768" loading="lazy">
+        <h3>Ouvir</h3>
+        <p>A primeira conversa é com quem vai conduzir o caso. Você conta o que aconteceu e nós dizemos quais documentos fazem falta.</p>
+      </article>
+      <article>
+        <img src="img/espiral.jpg" alt="Escada em espiral vista de baixo" width="1024" height="1024" loading="lazy">
+        <h3>Examinar</h3>
+        <p>Lemos as provas também com os olhos da outra parte. O resultado é um parecer escrito, com riscos, prazos e custos de cada caminho.</p>
+      </article>
+      <article>
+        <img src="img/horizonte.jpg" alt="Prédios do centro de São Paulo até o horizonte" width="1024" height="768" loading="lazy">
+        <h3>Decidir</h3>
+        <p>Você escolhe com a informação na mão: negociar, processar ou não fazer nada. A partir daí, cada andamento chega explicado, sem juridiquês.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <div class="contato-corpo">
+      <h2>Qual é o seu caso?</h2>
+      <form id="form" action="mailto:contato@seudominio.com.br" method="post" enctype="text/plain">
+        <fieldset>
+          <legend>Escolha a área</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="area" value="Litígios" checked><span>Litígios</span></label>
+            <label><input type="radio" name="area" value="Contratos"><span>Contratos</span></label>
+            <label><input type="radio" name="area" value="Imóveis"><span>Imóveis</span></label>
+            <label><input type="radio" name="area" value="Família"><span>Família</span></label>
+          </div>
+        </fieldset>
+        <label class="campo"><span>Seu nome</span><input name="nome" autocomplete="name" required></label>
+        <label class="campo"><span>O que aconteceu, em poucas linhas</span><textarea name="relato" rows="3" required></textarea></label>
+        <button class="botao" type="submit">Escrever e-mail</button>
+        <p class="nota">Abre o seu programa de e-mail com a mensagem pronta. Não envie documentos sigilosos neste primeiro contato.</p>
+      </form>
+    </div>
+    <footer>
+      <p><strong>Aresta Advogados</strong><br>OAB/SP 00.000</p>
+      <p>Rua Exemplo, 000<br>Centro, São Paulo</p>
+      <p><a href="mailto:contato@seudominio.com.br">contato@seudominio.com.br</a><br>(11) 0000-0000</p>
+      <details><summary>Créditos das fotos</summary>
+      <p><a href="https://commons.wikimedia.org/w/index.php?curid=139784701">Banespa Building</a>, Diego Torres Silvestre. <a href="https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg">Legal Contract &amp; Signature</a>, Blogtrepreneur. <a href="https://commons.wikimedia.org/w/index.php?curid=127485870">Edifício Copan</a>, Rodrigo Soldon. São Paulo park <a href="https://www.flickr.com/photos/94852245@N00/495168751">1</a> e <a href="https://www.flickr.com/photos/94852245@N00/698663785">2</a>, seier+seier. Todas <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. <a href="https://www.rawpixel.com/image/3302645/free-photo-image-copan-grunge-city-aerial-view">Vista aérea</a> e <a href="https://www.rawpixel.com/image/5908657/photo-image-public-domain-interior-free">escada</a>, CC0, rawpixel. Fotos recortadas e convertidas para preto e branco.</p></details>
+    </footer>
+  </section>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>
